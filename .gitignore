@@ -1,0 +1,18 @@
+# Yalnız kaynak kod depoya girer; arşivler, test verileri, derleme çıktıları yerel kalır.
+*
+!*/
+!.gitignore
+!.gitattributes
+!README.md
+!*.py
+!*.spec
+!lzz8/lzz8_icon.png
+!esp32/LZZ8_ESP_IDF_DEFLATE_SD/**
+
+# PyInstaller çıktıları (exe'ler istenirse GitHub Release'e eklenir)
+build/
+dist/
+__pycache__/
+
+# Aynı dosyaların kopyaları
+old/Yeni klasör*/
