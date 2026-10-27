@@ -1,4 +1,4 @@
-# Yalnız kaynak kod depoya girer; arşivler, test verileri, derleme çıktıları yerel kalır.
+# Only source code goes into the repo; archives, test data and build output stay local.
 *
 !*/
 !.gitignore
@@ -7,12 +7,13 @@
 !*.py
 !*.spec
 !lzz8/lzz8_icon.png
+!bin/pyZip.exe
 !esp32/LZZ8_ESP_IDF_DEFLATE_SD/**
 
-# PyInstaller çıktıları (exe'ler istenirse GitHub Release'e eklenir)
+# PyInstaller output (the ready-to-run exe is bin/pyZip.exe)
 build/
 dist/
 __pycache__/
 
-# Aynı dosyaların kopyaları
+# Duplicate copies
 old/Yeni klasör*/
