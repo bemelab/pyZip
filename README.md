@@ -3,6 +3,10 @@
 A Tkinter archive manager for `.lzz` archives with folder support. Each version can open the archives of the versions before it; the latest is **LZZ8**.
 `esp32/` holds an ESP-IDF project that extracts LZZ8 archives from an SD card.
 
+![LZZ8 main window after creating an archive with Auto Best](docs/images/main-window.png)
+
+*LZZ8 after packing sample folders with Auto Best: the result box shows which codec won for how many files.*
+
 ## Quick try (Windows)
 
 Download [`bin/pyZip.exe`](bin/pyZip.exe) and run it. No Python needed.

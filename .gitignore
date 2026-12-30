@@ -7,6 +7,7 @@
 !*.py
 !*.spec
 !lzz8/lzz8_icon.png
+!docs/images/*.png
 !bin/pyZip.exe
 !esp32/LZZ8_ESP_IDF_DEFLATE_SD/**
 
