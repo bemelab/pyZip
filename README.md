@@ -3,6 +3,8 @@
 Tkinter arayüzlü, klasör destekli `.lzz` arşiv yöneticisi. Her sürüm bir öncekinin arşivlerini açabilir; en yenisi **LZZ8** (`elfazip`).
 `esp32\` altında LZZ8 arşivini SD karttan açan ESP-IDF projesi var.
 
+![LZZ8 main window after creating an archive with Auto Best](docs/images/main-window.png)
+
 ## Sürümler
 
 | Sürüm | Dosya | Ne eklendi |

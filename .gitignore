@@ -7,6 +7,7 @@
 !*.py
 !*.spec
 !lzz8/lzz8_icon.png
+!docs/images/*.png
 !esp32/LZZ8_ESP_IDF_DEFLATE_SD/**
 
 # PyInstaller çıktıları (exe'ler istenirse GitHub Release'e eklenir)
